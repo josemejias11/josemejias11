@@ -1,9 +1,9 @@
-# Hi, I'm Jose David Mejias 👋
+# Hi, I'm Jose David Mejias 
 
 **Senior QA Engineer** · 14 years in functional, regression, API and accessibility testing for enterprise web and mobile products.
 I scale test coverage with **Playwright + TypeScript** and AI-assisted workflows (Claude Code, MCP servers).
 
-📍 Costa Rica · fully remote (CST/EST) · 🟢 Open to work · 🌐 [My CV and portfolio](https://cv-portfolio-ivory-three.vercel.app)
+📍 Costa Rica · fully remote (CST/EST) · 🌐 [My CV and portfolio](https://cv-portfolio-ivory-three.vercel.app)
 
 ## What I build
 
