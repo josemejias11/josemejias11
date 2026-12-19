@@ -4,7 +4,7 @@
 
 I scale test coverage with **Playwright + TypeScript** and AI-assisted workflows (Claude Code, MCP servers).
 
-📍 Costa Rica · fully remote (CST/EST) · 🌐 [My CV and portfolio](https://cv-portfolio-ivory-three.vercel.app)
+📍 Costa Rica · fully remote (CST/EST) · 🌐 [My CV and portfolio](https://cv-portfolio-ten-rho.vercel.app)
 
 ## What I build
 
